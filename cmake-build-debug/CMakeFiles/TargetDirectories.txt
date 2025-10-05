@@ -1,0 +1,3 @@
+C:/Users/kjeti/Documents/Koder/C++/Stacks & Queues/cmake-build-debug/CMakeFiles/Stacks___Queues.dir
+C:/Users/kjeti/Documents/Koder/C++/Stacks & Queues/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/kjeti/Documents/Koder/C++/Stacks & Queues/cmake-build-debug/CMakeFiles/rebuild_cache.dir
