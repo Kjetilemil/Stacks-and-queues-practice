@@ -39,7 +39,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "Stacks___Queues::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Stacks___Queues-Debug-5fae358ee59d3a109d22.json",
+					"jsonFile" : "target-Stacks___Queues-Debug-31abeefa7fc17544fd3b.json",
 					"name" : "Stacks___Queues",
 					"projectIndex" : 0
 				}
@@ -49,12 +49,12 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "C:/Users/kjeti/Documents/Koder/C++/Stacks & Queues/cmake-build-debug",
-		"source" : "C:/Users/kjeti/Documents/Koder/C++/Stacks & Queues"
+		"build" : "C:/Users/kjeti/Documents/My codes/stacks_and_queues/Stacks-and-queues-practice/cmake-build-debug",
+		"source" : "C:/Users/kjeti/Documents/My codes/stacks_and_queues/Stacks-and-queues-practice"
 	},
 	"version" : 
 	{
 		"major" : 2,
-		"minor" : 6
+		"minor" : 8
 	}
 }

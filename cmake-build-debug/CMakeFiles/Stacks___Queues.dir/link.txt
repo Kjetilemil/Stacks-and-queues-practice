@@ -1,0 +1,3 @@
+"D:\Clion\CLion 2025.2.1\bin\cmake\win\x64\bin\cmake.exe" -E rm -f CMakeFiles\Stacks___Queues.dir/objects.a
+"D:\Clion\CLion 2025.2.1\bin\mingw\bin\ar.exe" qc CMakeFiles\Stacks___Queues.dir/objects.a @CMakeFiles\Stacks___Queues.dir\objects1.rsp
+"D:\Clion\CLion 2025.2.1\bin\mingw\bin\g++.exe" -g -Wl,--whole-archive CMakeFiles\Stacks___Queues.dir/objects.a -Wl,--no-whole-archive -o Stacks___Queues.exe -Wl,--out-implib,libStacks___Queues.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Stacks___Queues.dir\linkLibs.rsp

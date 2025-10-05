@@ -52,6 +52,8 @@ public:
 };
 
 void printStackResults();
+void printReverseResults();
+void printFactorialStackResults();
 
 
 

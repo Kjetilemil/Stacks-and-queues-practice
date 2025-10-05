@@ -8,6 +8,10 @@ int main() {
 
     printStackResults();
     printQueueResults();
+    printReverseResults();
+    printFactorialStackResults();
+
+
 
 
     return 0;

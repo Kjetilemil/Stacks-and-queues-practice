@@ -10,7 +10,7 @@ void printQueueResults(){
     TQueue tqueue;
 
     std::cout << std::endl;
-    std::cout << "############### Queue test  ###############" << std::endl;
+    std::cout << "############### 2. Queue test  ###############" << std::endl;
     std::cout << std::endl;
 
     // Test for empty queue
