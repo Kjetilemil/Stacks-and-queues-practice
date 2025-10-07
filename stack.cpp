@@ -7,6 +7,7 @@
 #include <stack>
 
 // Function for reversing a string
+// Time: O(n), Space: O(n)
 std::string reverse(std::string input){
 TStack tstack;
     std::string result = "";
@@ -24,6 +25,7 @@ TStack tstack;
 }
 
 // Function for a factoriel stack
+// Time: O(x), Space: O(x)
 int factorialStack(int x) {
 
     int result = 1;
@@ -81,7 +83,7 @@ void printStackResults(){
     std::cout << std::endl;
 
     // Test for pop
-    std::cout << "Poping removes the top element in the stack (5 elements in stack)" << std::endl;
+    std::cout << "Poping removes the top element in the stack (10001 elements in stack)" << std::endl;
     std::cout << "1. pop: " << tstack.pop() << std::endl;
     std::cout << "2. pop: " << tstack.pop() << std::endl;
     std::cout << "3. pop: " << tstack.pop() << std::endl;
@@ -94,14 +96,12 @@ void printStackResults(){
     std::cout << "6. pop: " << tstack.pop() << std::endl;
     std::cout << std::endl;
 
+    // Creating a stack overflow
     std::cout << "Adding to many elements causes a stack overflow" << std::endl;
-    std::cout << "Adding 6 elements to stack.." << std::endl;
-    tstack.push(10); // adds 10 in the stack
-    tstack.push(20); // adds 20 in the stack
-    tstack.push(30); // adds 30 in the stack
-    tstack.push(40); // adds 40 in the stack
-    tstack.push(50); // adds 50 in the stack
-    tstack.push(60); // adds 60 in the stack - causes stack overflow
+    std::cout << "Adding 10001 elements to stack.." << std::endl;
+    for (int i = 0; i < 10001; i++) {
+        tstack.push(i);
+    }
 }
 
 void printReverseResults() {

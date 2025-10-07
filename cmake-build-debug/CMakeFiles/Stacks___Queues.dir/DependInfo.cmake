@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "C:/Users/kjeti/Documents/My codes/stacks_and_queues/Stacks-and-queues-practice/grid.cpp" "CMakeFiles/Stacks___Queues.dir/grid.cpp.obj" "gcc" "CMakeFiles/Stacks___Queues.dir/grid.cpp.obj.d"
   "C:/Users/kjeti/Documents/My codes/stacks_and_queues/Stacks-and-queues-practice/main.cpp" "CMakeFiles/Stacks___Queues.dir/main.cpp.obj" "gcc" "CMakeFiles/Stacks___Queues.dir/main.cpp.obj.d"
   "C:/Users/kjeti/Documents/My codes/stacks_and_queues/Stacks-and-queues-practice/queue.cpp" "CMakeFiles/Stacks___Queues.dir/queue.cpp.obj" "gcc" "CMakeFiles/Stacks___Queues.dir/queue.cpp.obj.d"
   "C:/Users/kjeti/Documents/My codes/stacks_and_queues/Stacks-and-queues-practice/stack.cpp" "CMakeFiles/Stacks___Queues.dir/stack.cpp.obj" "gcc" "CMakeFiles/Stacks___Queues.dir/stack.cpp.obj.d"

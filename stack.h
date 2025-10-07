@@ -6,18 +6,22 @@
 #define STACKS___QUEUES_STACK_H
 
 #include <iostream>
+#include "maxsize.h"
+
+//const int MAX_SIZE = 1000;
 
 
 // LIFO - last in first out
 class TStack {
 public:
     int top = -1; // top of stack index
-    int array [5]; // Defines the size of the stack
+    int array [MAX_SIZE]; // Defines the size of the stack - this is set to 1000 beacuse of the grid test
 
 
     // Push function
+    // Time: O(1), Space: O(1)
     void push(int element){
-        if (top >= 5 - 1){
+        if (top >= MAX_SIZE - 1){
             std::cout << "Stack Overflow!" <<std::endl;
             return;
         }
@@ -26,6 +30,7 @@ public:
     }
 
     // Pop function
+    // Time: O(1), Space: O(1)
     int pop(){
         if (top < 0){
             std::cout << "Stack Underflow" << std::endl;
@@ -37,6 +42,7 @@ public:
     }
 
     // Function to see the top element in stack
+    // Time: O(1), Space: O(1)
     int peek(){
         if (top < 0){
             std::cout << "Empty Stack!" << std::endl;

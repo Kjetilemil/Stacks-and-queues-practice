@@ -128,6 +128,30 @@ Stacks___Queues/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Stacks___Queues.dir\build.make CMakeFiles/Stacks___Queues.dir/build
 .PHONY : Stacks___Queues/fast
 
+grid.obj: grid.cpp.obj
+.PHONY : grid.obj
+
+# target to build an object file
+grid.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Stacks___Queues.dir\build.make CMakeFiles/Stacks___Queues.dir/grid.cpp.obj
+.PHONY : grid.cpp.obj
+
+grid.i: grid.cpp.i
+.PHONY : grid.i
+
+# target to preprocess a source file
+grid.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Stacks___Queues.dir\build.make CMakeFiles/Stacks___Queues.dir/grid.cpp.i
+.PHONY : grid.cpp.i
+
+grid.s: grid.cpp.s
+.PHONY : grid.s
+
+# target to generate assembly for a file
+grid.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Stacks___Queues.dir\build.make CMakeFiles/Stacks___Queues.dir/grid.cpp.s
+.PHONY : grid.cpp.s
+
 main.obj: main.cpp.obj
 .PHONY : main.obj
 
@@ -209,6 +233,9 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... Stacks___Queues
+	@echo ... grid.obj
+	@echo ... grid.i
+	@echo ... grid.s
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s

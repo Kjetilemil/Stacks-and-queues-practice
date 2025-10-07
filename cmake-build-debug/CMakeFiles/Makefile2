@@ -84,12 +84,12 @@ clean: CMakeFiles/Stacks___Queues.dir/clean
 CMakeFiles/Stacks___Queues.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Stacks___Queues.dir\build.make CMakeFiles/Stacks___Queues.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Stacks___Queues.dir\build.make CMakeFiles/Stacks___Queues.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kjeti\Documents\My codes\stacks_and_queues\Stacks-and-queues-practice\cmake-build-debug\CMakeFiles" --progress-num=1,2,3,4 "Built target Stacks___Queues"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kjeti\Documents\My codes\stacks_and_queues\Stacks-and-queues-practice\cmake-build-debug\CMakeFiles" --progress-num=1,2,3,4,5 "Built target Stacks___Queues"
 .PHONY : CMakeFiles/Stacks___Queues.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/Stacks___Queues.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\kjeti\Documents\My codes\stacks_and_queues\Stacks-and-queues-practice\cmake-build-debug\CMakeFiles" 4
+	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\kjeti\Documents\My codes\stacks_and_queues\Stacks-and-queues-practice\cmake-build-debug\CMakeFiles" 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/Stacks___Queues.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\kjeti\Documents\My codes\stacks_and_queues\Stacks-and-queues-practice\cmake-build-debug\CMakeFiles" 0
 .PHONY : CMakeFiles/Stacks___Queues.dir/rule
@@ -101,7 +101,7 @@ Stacks___Queues: CMakeFiles/Stacks___Queues.dir/rule
 # codegen rule for target.
 CMakeFiles/Stacks___Queues.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Stacks___Queues.dir\build.make CMakeFiles/Stacks___Queues.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kjeti\Documents\My codes\stacks_and_queues\Stacks-and-queues-practice\cmake-build-debug\CMakeFiles" --progress-num=1,2,3,4 "Finished codegen for target Stacks___Queues"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kjeti\Documents\My codes\stacks_and_queues\Stacks-and-queues-practice\cmake-build-debug\CMakeFiles" --progress-num=1,2,3,4,5 "Finished codegen for target Stacks___Queues"
 .PHONY : CMakeFiles/Stacks___Queues.dir/codegen
 
 # clean rule for target.

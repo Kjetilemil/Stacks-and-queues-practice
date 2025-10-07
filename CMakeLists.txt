@@ -5,4 +5,8 @@ set(CMAKE_CXX_STANDARD 17)
 
 add_executable(Stacks___Queues main.cpp stack.cpp stack.h
         queue.cpp
-        queue.h)
+        queue.h
+        grid.cpp
+        grid.h
+        maxsize.h
+)

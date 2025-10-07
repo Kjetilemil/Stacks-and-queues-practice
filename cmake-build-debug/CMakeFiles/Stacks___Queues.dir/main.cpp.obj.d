@@ -143,4 +143,6 @@ CMakeFiles/Stacks___Queues.dir/main.cpp.obj: \
  D:/Clion/CLion\ 2025.2.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/istream \
  D:/Clion/CLion\ 2025.2.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/istream.tcc \
  C:\Users\kjeti\Documents\My\ codes\stacks_and_queues\Stacks-and-queues-practice\stack.h \
- C:\Users\kjeti\Documents\My\ codes\stacks_and_queues\Stacks-and-queues-practice\queue.h
+ C:\Users\kjeti\Documents\My\ codes\stacks_and_queues\Stacks-and-queues-practice\maxsize.h \
+ C:\Users\kjeti\Documents\My\ codes\stacks_and_queues\Stacks-and-queues-practice\queue.h \
+ C:\Users\kjeti\Documents\My\ codes\stacks_and_queues\Stacks-and-queues-practice\grid.h
